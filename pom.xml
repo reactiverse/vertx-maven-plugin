@@ -90,7 +90,7 @@
         <vertx-core.version>5.1.1</vertx-core.version>
         <assertj-core.version>3.27.7</assertj-core.version>
         <junit.version>4.13.2</junit.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
 
         <skipTests>false</skipTests>
 
